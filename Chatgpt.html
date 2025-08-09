@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>RSVP — Usman Ji Ka Bera</title>
+  <style>
+    body {
+      font-family: Georgia, serif;
+      background-color: #f5f0e6;
+      margin: 0;
+      padding: 20px;
+      color: #2b2b2b;
+    }
+    .card {
+      max-width: 500px;
+      margin: auto;
+      background: #f5f0e6;
+      padding: 20px;
+      border-radius: 8px;
+      border: 1px solid #ddd;
+    }
+    h1 {
+      font-size: 22px;
+      font-weight: bold;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    hr {
+      margin: 15px 0;
+      border: none;
+      border-top: 1px solid #aaa;
+    }
+    label {
+      display: block;
+      margin-top: 12px;
+      font-weight: bold;
+    }
+    input, textarea {
+      width: 100%;
+      padding: 8px;
+      margin-top: 4px;
+      border: 1px solid #999;
+      border-radius: 4px;
+      font-size: 14px;
+    }
+    .checkbox-group {
+      margin-top: 10px;
+    }
+    .checkbox-group label {
+      font-weight: normal;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 5px;
+    }
+    button {
+      margin-top: 16px;
+      padding: 10px;
+      width: 100%;
+      background: #b82e1f;
+      color: white;
+      font-size: 16px;
+      border: none;
+      border-radius: 4px;
+      cursor: pointer;
+    }
+    button:hover {
+      background: #a12619;
+    }
+    .icon {
+      font-size: 18px;
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h1>📍 RSVP — USMAN JI KA BERA</h1>
+    <hr>
+    <p>📅 <b>Date:</b> 16 August 2025</p>
+    <p>⏰ <b>Time:</b> 5:00 PM</p>
+    <p>📍 <b>Venue:</b> Usman Ji ka Bera</p>
+    <hr>
+    <form action="https://formspree.io/f/xnnzlnnd" method="POST">
+      <p><b>Please confirm your presence</b></p>
+      <div class="checkbox-group">
+        <label><input type="radio" name="attendance" value="Yes, I am coming" required> Yes, I am coming</label>
+        <label><input type="radio" name="attendance" value="No, I can’t come"> No, I can’t come</label>
+      </div>
+      <label>Name:
+        <input type="text" name="name" required>
+      </label>
+      <label>Number of Guests:
+        <input type="number" name="guests" min="0" required>
+      </label>
+      <label>Contact Number:
+        <input type="tel" name="contact" required>
+      </label>
+      <button type="submit">Submit RSVP</button>
+    </form>
+  </div>
+</body>
+</html>
